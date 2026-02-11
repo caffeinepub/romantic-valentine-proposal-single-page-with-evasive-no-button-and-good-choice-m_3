@@ -1,0 +1,89 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Valentine single-page prompt with evasive No button and Good choice meme reveal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Build a single-purpose, single-page Valentine prompt UI with exactly two options (Yes/No) and a pink/white romantic theme suitable for iPad Chrome.",
+      "acceptanceCriteria": [
+        "The landing view shows one clear question: “Will you be my Valentine?”",
+        "Exactly two buttons are present and labeled “Yes” and “No”.",
+        "The page uses a consistent pink/white romantic theme (background, buttons, typography) and is readable on tablet-sized screens.",
+        "No additional unrelated app features/pages are introduced."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "create",
+          "description": "Create the single-page Valentine UI (question + exactly two buttons) with responsive layout tuned for iPad/tablet dimensions; keep the experience single-purpose with only Yes/No and no extra routes or features."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "create",
+          "description": "Add global styling to establish a consistent pink/white romantic theme (background, typography defaults) while keeping all user-facing text in English and maintaining readability on tablet-sized screens."
+        },
+        {
+          "path": "frontend/index.html",
+          "operation": "modify",
+          "description": "Confirm/adjust document metadata (title already present) and ensure viewport settings remain appropriate for iPad Chrome rendering."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Make the “No” button evasive on hover (desktop) and on touch/pointer-down (iPad/touch) while keeping it visible on-screen and not overlapping the “Yes” button.",
+      "acceptanceCriteria": [
+        "On desktop, when the pointer enters/hover-targets the “No” button, the “No” button relocates away from the pointer.",
+        "On touch devices (e.g., iPad Chrome), attempting to tap/press the “No” button causes it to relocate before a click is registered.",
+        "It is not practically possible to click/tap “No” during normal use.",
+        "The “No” button remains visible on-screen (does not move off-canvas permanently) and does not overlap the “Yes” button."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Implement evasive behavior for the “No” button using pointer events (e.g., pointer enter and pointer down) to reposition it within a bounded container, ensuring it stays on-canvas and avoids overlapping the “Yes” button."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "On “Yes” click, update the same page (no reload) to show a celebratory message and reveal the “Good choice” meme image.",
+      "acceptanceCriteria": [
+        "Clicking “Yes” consistently triggers a state change without page reload.",
+        "After clicking “Yes”, a meme image is shown on the page.",
+        "The displayed meme image includes the exact text “Good choice” visible within the image.",
+        "The post-Yes view remains within the same single page and is responsive on iPad-sized screens."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add client-side state to switch from the prompt view to a celebratory post-Yes view (no navigation) that renders the meme image and keeps the layout responsive for iPad-sized screens."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Add the required generated meme image under frontend/public/assets/generated and render it via a static frontend path (no backend image routing).",
+      "acceptanceCriteria": [
+        "The meme image file is stored in frontend/public/assets/generated.",
+        "The frontend references the image via a static path and successfully loads it in the browser.",
+        "No backend endpoints are used for serving the image."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/assets/generated/valentine-good-choice-meme.dim_1200x800.png",
+          "operation": "create",
+          "description": "Add the required static asset file at the exact path frontend/public/assets/generated/valentine-good-choice-meme.dim_1200x800.png for direct static loading by the frontend."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Reference and render the static meme image from frontend/public/assets/generated/valentine-good-choice-meme.dim_1200x800.png in the post-Yes view using a static asset path, with no backend involvement."
+        }
+      ]
+    }
+  ]
+}

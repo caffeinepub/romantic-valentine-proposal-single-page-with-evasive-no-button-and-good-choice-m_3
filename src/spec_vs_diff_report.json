@@ -1,0 +1,66 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-11T10:29:56.655Z",
+  "summary": "The diff adds a Valentine-themed React UI with stateful Yes/No behavior and a post-Yes meme image render, plus significant unrequested Internet Identity/react-query/actor plumbing and a backend stub. The required static image asset file itself is not shown as added under the specified public assets path.",
+  "missing_requirements": [
+    {
+      "id": "REQ-4",
+      "requirement": "Add the required static image asset(s) under frontend/public/assets/generated and render them directly from the frontend (no backend image routing).",
+      "reason": "The UI references the expected static path, but the diff summary does not show the required image file being added under frontend/public/assets/generated.",
+      "evidence": [
+        "frontend/src/App.tsx (references /assets/generated/valentine-good-choice-meme.dim_1200x800.png)",
+        "ADDED FILES list (no frontend/public/assets/generated/valentine-good-choice-meme.dim_1200x800.png shown)"
+      ]
+    }
+  ],
+  "hallucinated_features": [
+    {
+      "description": "Backend canister stub added (backend/main.mo) despite backend being a non-goal.",
+      "reason": "BuildRequest explicitly lists backend canister logic/persistent storage as non-goals; no backend work was requested.",
+      "evidence": [
+        "backend/main.mo"
+      ]
+    },
+    {
+      "description": "Internet Identity authentication/provider implementation added and wired into the app.",
+      "reason": "User authentication (Internet Identity) is explicitly listed as a non-goal and not part of the requested single-purpose Yes/No Valentine prompt.",
+      "evidence": [
+        "frontend/src/hooks/useInternetIdentity.ts",
+        "frontend/src/main.tsx"
+      ]
+    },
+    {
+      "description": "Actor creation hook and authenticated/anonymous actor switching logic added (react-query based).",
+      "reason": "No backend interaction is required for this single-page experience; adding actor/query plumbing is unrequested and introduces extra flow/complexity.",
+      "evidence": [
+        "frontend/src/hooks/useActor.ts",
+        "frontend/src/main.tsx",
+        "frontend/src/hooks/useQueries.ts"
+      ]
+    },
+    {
+      "description": "React Query client/provider setup added.",
+      "reason": "BuildRequest does not request data fetching/caching infrastructure; this is unrelated to the Valentine Yes/No UI.",
+      "evidence": [
+        "frontend/src/main.tsx"
+      ]
+    }
+  ],
+  "confidence": 0.74,
+  "changed_files": [
+    "all_files_summary.json",
+    "backend/main.mo",
+    "frontend-file-summaries.txt",
+    "frontend/index.css",
+    "frontend/index.html",
+    "frontend/src/App.tsx",
+    "frontend/src/hooks/useActor.ts",
+    "frontend/src/hooks/useInternetIdentity.ts",
+    "frontend/src/hooks/useQueries.ts",
+    "frontend/src/index.css",
+    "frontend/src/main.tsx",
+    "frontend/tailwind.config.js",
+    "project_state.json"
+  ]
+}

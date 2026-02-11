@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Interactive romantic Valentine’s proposal webpage (pink/white theme) with Yes/No choices, where the No button dodges the cursor and clicking Yes reveals a “Good choice” meme image; runnable locally on iPad Chrome using HTML/CSS/JS.",
+  "architectural_notes": [
+    "Implement as a self-contained HTML page with embedded CSS/JS for easy local running in Chrome on iPad."
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Romantic meme-style image with the visible text “Good choice” (valentine-good-choice-meme.dim_1200x800.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-single-page-romantic-valentine-proposal-ui-that-asks-will-you-be-my-valentine-and-presents-exactly-two-options-yes-and-no-styled-with-a-pink-and-white-romantic-theme-suitable-for-running-in-ipad-chrome",
+      "title": "Create a single-page romantic Valentine proposal UI that asks: “Will you be my Valentine?” and presents exactly two options: “Yes” and “No”, styled with a pink-and-white romantic theme suitable for running in iPad Chrome.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-evasive-behavior-for-the-no-button-so-that-when-the-user-s-cursor-hovers-over-it-the-button-moves-away-to-prevent-being-clicked-also-handle-ipad-touch-interaction-by-moving-the-no-button-away-on-touch-pointer-down-attempts-so-it-cannot-be-tapped",
+      "title": "Implement evasive behavior for the “No” button so that when the user’s cursor hovers over it, the button moves away to prevent being clicked; also handle iPad/touch interaction by moving the “No” button away on touch/pointer-down attempts so it cannot be tapped.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-when-the-user-clicks-yes-replace-or-update-the-ui-to-show-a-celebratory-message-and-display-a-meme-image-that-contains-the-text-good-choice",
+      "title": "When the user clicks “Yes”, replace or update the UI to show a celebratory message and display a meme image that contains the text: “Good choice”.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-the-required-static-image-asset-s-under-frontend-public-assets-generated-and-render-them-directly-from-the-frontend-no-backend-image-routing",
+      "title": "Add the required static image asset(s) under frontend/public/assets/generated and render them directly from the frontend (no backend image routing).",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create a simple romantic Valentine webpage (pink/white) with Yes/No buttons; No dodges cursor and Yes click shows a “Good choice” meme image; runs in iPad Chrome via HTML/CSS/JS.",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Romantic Valentine proposal single-page with evasive “No” button and “Good choice” meme reveal",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

@@ -1,0 +1,6 @@
+{
+  "frontend/src/App.tsx": "Single-page Valentine's Day proposal component with an evasive \"No\" button that moves on hover/touch and a \"Yes\" button that reveals a celebratory meme image with smooth animations and romantic styling.",
+  "frontend/src/index.css": "Global styles defining a romantic pink-and-white OKLCH color palette with custom romantic color tokens, animations, and typography optimized for the Valentine's Day theme.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with custom romantic color palette (romantic-light, romantic-medium, romantic-accent, romantic-deep, romantic-dark) and Inter font family for consistent romantic theming.",
+  "frontend/src/hooks/useQueries.ts": "Minimal placeholder file as the Valentine app operates entirely client-side without backend queries."
+}

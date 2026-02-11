@@ -1,0 +1,79 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-single-page-romantic-valentine-proposal-ui-that-asks-will-you-be-my-valentine-and-presents-exactly-two-options-yes-and-no-styled-with-a-pink-and-white-romantic-theme-suitable-for-running-in-ipad-chrome",
+      "featureTitle": "Create a single-page romantic Valentine proposal UI that asks: “Will you be my Valentine?” and presents exactly two options: “Yes” and “No”, styled with a pink-and-white romantic theme suitable for running in iPad Chrome.",
+      "files": [
+        "frontend/index.html",
+        "frontend/src/App.tsx",
+        "frontend/src/index.css"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-evasive-behavior-for-the-no-button-so-that-when-the-user-s-cursor-hovers-over-it-the-button-moves-away-to-prevent-being-clicked-also-handle-ipad-touch-interaction-by-moving-the-no-button-away-on-touch-pointer-down-attempts-so-it-cannot-be-tapped",
+      "featureTitle": "Implement evasive behavior for the “No” button so that when the user’s cursor hovers over it, the button moves away to prevent being clicked; also handle iPad/touch interaction by moving the “No” button away on touch/pointer-down attempts so it cannot be tapped.",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-when-the-user-clicks-yes-replace-or-update-the-ui-to-show-a-celebratory-message-and-display-a-meme-image-that-contains-the-text-good-choice",
+      "featureTitle": "When the user clicks “Yes”, replace or update the UI to show a celebratory message and display a meme image that contains the text: “Good choice”.",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-the-required-static-image-asset-s-under-frontend-public-assets-generated-and-render-them-directly-from-the-frontend-no-backend-image-routing",
+      "featureTitle": "Add the required static image asset(s) under frontend/public/assets/generated and render them directly from the frontend (no backend image routing).",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

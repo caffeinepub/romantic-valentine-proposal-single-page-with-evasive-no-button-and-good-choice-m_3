@@ -1,0 +1,108 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 1rem;
+        
+        /* Romantic pink and white color palette */
+        --romantic-light: 0.98 0.02 350;
+        --romantic-medium: 0.95 0.05 345;
+        --romantic-accent: 0.92 0.08 340;
+        --romantic-deep: 0.65 0.18 350;
+        --romantic-dark: 0.45 0.15 345;
+        
+        /* Base theme colors using romantic palette */
+        --background: 0.98 0.02 350;
+        --foreground: 0.25 0.12 345;
+        --card: 1 0 0;
+        --card-foreground: 0.25 0.12 345;
+        --popover: 1 0 0;
+        --popover-foreground: 0.25 0.12 345;
+        --primary: 0.65 0.18 350;
+        --primary-foreground: 1 0 0;
+        --secondary: 0.95 0.05 345;
+        --secondary-foreground: 0.45 0.15 345;
+        --muted: 0.95 0.05 345;
+        --muted-foreground: 0.55 0.12 345;
+        --accent: 0.92 0.08 340;
+        --accent-foreground: 0.45 0.15 345;
+        --destructive: 0.577 0.245 27.325;
+        --destructive-foreground: 0.985 0 0;
+        --border: 0.88 0.06 345;
+        --input: 0.88 0.06 345;
+        --ring: 0.65 0.18 350;
+        --chart-1: 0.65 0.18 350;
+        --chart-2: 0.75 0.15 340;
+        --chart-3: 0.85 0.10 335;
+        --chart-4: 0.70 0.16 355;
+        --chart-5: 0.80 0.12 330;
+    }
+
+    .dark {
+        --romantic-light: 0.25 0.12 345;
+        --romantic-medium: 0.30 0.14 340;
+        --romantic-accent: 0.35 0.16 335;
+        --romantic-deep: 0.75 0.18 350;
+        --romantic-dark: 0.55 0.15 345;
+        
+        --background: 0.20 0.10 345;
+        --foreground: 0.95 0.05 345;
+        --card: 0.25 0.12 345;
+        --card-foreground: 0.95 0.05 345;
+        --popover: 0.25 0.12 345;
+        --popover-foreground: 0.95 0.05 345;
+        --primary: 0.75 0.18 350;
+        --primary-foreground: 0.20 0.10 345;
+        --secondary: 0.30 0.14 340;
+        --secondary-foreground: 0.95 0.05 345;
+        --muted: 0.30 0.14 340;
+        --muted-foreground: 0.70 0.12 345;
+        --accent: 0.35 0.16 335;
+        --accent-foreground: 0.95 0.05 345;
+        --destructive: 0.704 0.191 22.216;
+        --destructive-foreground: 0.95 0.05 345;
+        --border: 0.35 0.14 340;
+        --input: 0.35 0.14 340;
+        --ring: 0.65 0.16 350;
+    }
+
+    * {
+        @apply border-border;
+    }
+    
+    body {
+        @apply bg-background text-foreground;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+    }
+}
+
+@layer utilities {
+    .animate-in {
+        animation: fadeIn 0.5s ease-in;
+    }
+    
+    .fade-in {
+        animation: fadeIn 0.7s ease-in;
+    }
+    
+    .delay-100 {
+        animation-delay: 0.1s;
+    }
+    
+    .delay-200 {
+        animation-delay: 0.2s;
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

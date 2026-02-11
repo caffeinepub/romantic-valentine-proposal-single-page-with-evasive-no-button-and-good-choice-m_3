@@ -1,0 +1,101 @@
+{
+  "kind": "build_request",
+  "title": "Romantic Valentine proposal single-page with evasive “No” button and “Good choice” meme reveal",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a single-page romantic Valentine proposal UI that asks: “Will you be my Valentine?” and presents exactly two options: “Yes” and “No”, styled with a pink-and-white romantic theme suitable for running in iPad Chrome.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Create an interactive web page as a surprise for my girlfriend... to ask her to be my Valentine.",
+          "There should be two options: Yes or No.",
+          "The page should be themed romantically with a pink and white color scheme"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The landing view shows one clear question: “Will you be my Valentine?”",
+        "Exactly two buttons are present and labeled “Yes” and “No”.",
+        "The page uses a consistent pink/white romantic theme (background, buttons, typography) and is readable on tablet-sized screens.",
+        "No additional unrelated app features/pages are introduced."
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Implement evasive behavior for the “No” button so that when the user’s cursor hovers over it, the button moves away to prevent being clicked; also handle iPad/touch interaction by moving the “No” button away on touch/pointer-down attempts so it cannot be tapped.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "When she hovers her cursor over No, it should move away so she cannot click it, forcing her to click only on Yes.",
+          "...run it on my iPad using Chrome."
+        ]
+      },
+      "acceptanceCriteria": [
+        "On desktop, when the pointer enters/hover-targets the “No” button, the “No” button relocates away from the pointer.",
+        "On touch devices (e.g., iPad Chrome), attempting to tap/press the “No” button causes it to relocate before a click is registered.",
+        "It is not practically possible to click/tap “No” during normal use.",
+        "The “No” button remains visible on-screen (does not move off-canvas permanently) and does not overlap the “Yes” button."
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "When the user clicks “Yes”, replace or update the UI to show a celebratory message and display a meme image that contains the text: “Good choice”.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "When she clicks Yes, show her a meme image telling her “Good choice"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Clicking “Yes” consistently triggers a state change without page reload.",
+        "After clicking “Yes”, a meme image is shown on the page.",
+        "The displayed meme image includes the exact text “Good choice” visible within the image.",
+        "The post-Yes view remains within the same single page and is responsive on iPad-sized screens."
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Add the required static image asset(s) under frontend/public/assets/generated and render them directly from the frontend (no backend image routing).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "show her a meme image"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The meme image file is stored in frontend/public/assets/generated.",
+        "The frontend references the image via a static path and successfully loads it in the browser.",
+        "No backend endpoints are used for serving the image."
+      ]
+    }
+  ],
+  "constraints": [
+    "Use English for all user-facing text.",
+    "Do not modify files under frontend/src/components/ui or any immutable paths listed in SYSTEM_CONTEXT.",
+    "Keep the experience as a single-purpose Valentine prompt (no extra flows/features beyond Yes/No and the Yes reveal)."
+  ],
+  "nonGoals": [
+    "Implementing backend canister logic or persistent storage.",
+    "User authentication (Internet Identity) or user accounts.",
+    "Multiple pages/routes, admin panels, analytics, sharing, or social integrations."
+  ],
+  "imageRequirements": {
+    "required": [
+      "Romantic meme-style image with the visible text “Good choice” (valentine-good-choice-meme.dim_1200x800.png)"
+    ],
+    "edits": []
+  }
+}
